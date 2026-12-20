@@ -1,0 +1,7 @@
+cache/
+output/
+data/
+__pycache__/
+*.pyc
+catboost_info/
+.pytest_cache/
